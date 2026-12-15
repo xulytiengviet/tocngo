@@ -10,6 +10,7 @@ export default defineConfig({
   },
   build: {
     rollupOptions: {
+      input: { main: 'index.html', online: 'online.html' },
       output: {
         manualChunks: {
           'vendor-react': ['react', 'react-dom'],
