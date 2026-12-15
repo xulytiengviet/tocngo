@@ -1,6 +1,8 @@
 # Gia Phả Dòng Tộc — bản chia sẻ miễn phí
 
-## Tộc Ngô — Dashboard gia phả offline v1.1.0
+## Tộc Ngô — Dashboard gia phả offline v1.2.0
+
+Font **Be Vietnam Pro** (Google Fonts, Regular/SemiBold, SIL OFL 1.1) nhúng data URI vào HTML, dùng offline và trong bản xuất chỉ xem. Hoa văn chim Lạc được vector hóa từ ảnh mẫu người dùng, đơn giản hóa đường nét và phối vàng đồng; SVG có thể chỉnh sửa tại `public/hoa-van/chim-lac.svg`. Không phải bản sao khảo cổ. Giữ nguyên LocalStorage và định dạng JSON.
 
 **Giao diện Hồn Việt:** sắc bọoc-đô rượu vang, vàng đồng và ngà; họa tiết SVG nguyên bản cách điệu lấy cảm hứng từ trống đồng, chim Lạc, rồng và thuyền cổ. Không phải phục dựng khảo cổ hay xác nhận niên đại dòng họ. Tối ưu bố cục theo kích thước màn hình, vùng chạm, độ tương phản, bàn phím và in giấy. SVG và CSS đều nhúng trực tiếp, không cần mạng. Bản HTML xuất ra dùng cùng giao diện. Kho LocalStorage và cấu trúc JSON không đổi.
 
