@@ -1,5 +1,16 @@
 # Gia Phả Dòng Tộc — bản chia sẻ miễn phí
 
+## Tộc Ngô — Dashboard gia phả offline v1.0
+
+[Mở / tải HTML độc lập](public/gia-pha.html) · [Nguồn GitHub Pages](docs/index.html). Không cần Node.js, Supabase, tài khoản hoặc Internet. Nếu Pages chưa bật: Settings → Pages → Deploy from a branch → main → /docs.
+
+- Quản trị: thêm/sửa/xóa hồ sơ, cha/mẹ, nhiều vợ/chồng, chi nhánh, ngày sinh/mất; tính đời theo cha/mẹ và kiểm tra vòng lặp, mã trùng. Cây dùng cha làm nhánh chính, nếu thiếu thì dùng mẹ; hồ sơ chi tiết có cả hai.
+- Chọn hồ sơ được chia sẻ; tab Xem gia phả chỉ hiển thị các hồ sơ này. Xuất HTML chỉ xem có tìm kiếm không dấu, lọc đời, mở/thu gọn, in. Không chứa ghi chú nội bộ hoặc hồ sơ chưa chia sẻ; ngày sinh/mất và tiểu sử công khai vẫn có trong file, kiểm tra trước khi gửi.
+- Sao lưu JSON thường xuyên (toàn bộ hồ sơ, không mã hóa). Nhập JSON hoặc CSV 23 cột hiện có; dữ liệu CSV mặc định riêng tư và giữ nguyên dòng nguồn trong trường legacy. Trường hợp con nối theo mẹ có hai mã cha/mẹ trùng nhau được chuyển sang quan hệ mẹ. Nhập thay toàn bộ sau khi xác nhận.
+- LocalStorage phụ thuộc trình duyệt, hồ sơ người dùng và đường dẫn; file:// có thể khác nhau theo trình duyệt. Không có xác thực thật trong bản offline; tránh dùng trên máy chung. Hai bản HTML giống nhau trong public và docs để phục vụ Vite và Pages.
+- Bản online React/Supabase và giấy phép gốc giữ nguyên.
+
+
 Ứng dụng web quản lý và tra cứu gia phả dạng cây cho một dòng họ: xem cây
 theo đời, tìm người không dấu, tra xưng hô, đề xuất sửa thông tin có phê
 duyệt, nhật ký sửa kể cả Admin, kiểm tra dữ liệu tự động, xác nhận thông
