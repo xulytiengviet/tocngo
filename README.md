@@ -1,6 +1,8 @@
 # Gia Phả Dòng Tộc — bản chia sẻ miễn phí
 
-## Tộc Ngô — Dashboard gia phả offline v1.0
+## Tộc Ngô — Dashboard gia phả offline v1.1.0
+
+**Giao diện Hồn Việt:** sắc bọoc-đô rượu vang, vàng đồng và ngà; họa tiết SVG nguyên bản cách điệu lấy cảm hứng từ trống đồng, chim Lạc, rồng và thuyền cổ. Không phải phục dựng khảo cổ hay xác nhận niên đại dòng họ. Tối ưu bố cục theo kích thước màn hình, vùng chạm, độ tương phản, bàn phím và in giấy. SVG và CSS đều nhúng trực tiếp, không cần mạng. Bản HTML xuất ra dùng cùng giao diện. Kho LocalStorage và cấu trúc JSON không đổi.
 
 [Mở / tải HTML độc lập](public/gia-pha.html) · [Nguồn GitHub Pages](docs/index.html). Không cần Node.js, Supabase, tài khoản hoặc Internet. Trang chính GitHub Pages dùng `index.html` offline tại thư mục gốc. Settings → Pages → Deploy from a branch → main → /(root). Bản React/Supabase cũ vẫn có ở `online.html` khi chạy Vite hoặc build.
 
